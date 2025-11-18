@@ -1,16 +1,16 @@
 // #pragma GCC optimize("O2")
 #include <bits/stdc++.h>
+#include "debug.hpp"  // REMOVE
 using namespace std;
 
-#define rep(i, a, b) for(int i = a; i < (b); ++i)
-#define all(x) begin(x), end(x)
-#define sz(x) (int)(x).size()
-#define Mp make_pair
-typedef long long ll;
-typedef pair<int, int> pii;
-typedef vector<int> vi;
+#define int long long
+#define IN(x, v) (v.find(x) != v.end())
+#define FOR(i, a, b) for (int i = (a); i < (b); ++i)
+#define ITR(v) v.begin(), v.end()
+using vi = vector<int>;
 
 int32_t main() {
-	ios::sync_with_stdio(0);cin.tie(0); cout.tie(0);
-	cin.exceptions(cin.failbit);
+  freopen("input.txt", "r+", stdin);  // REMOVE
+  ios::sync_with_stdio(0); cin.tie(0);
+  cin.exceptions(cin.failbit);
 }
